@@ -1,0 +1,15 @@
+# AWS Configuration
+aws_region = "us-west-2"
+
+# Environment
+environment = "production"
+
+# Domain Configuration
+domain_name      = "descope.sb.fullbay.com"
+parent_zone_name = "sb.fullbay.com"
+
+# Application
+app_directory = ".."
+
+# CloudFront
+cloudfront_price_class = "PriceClass_100"
