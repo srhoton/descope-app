@@ -37,3 +37,23 @@ output "route53_record_fqdn" {
   description = "Fully qualified domain name of the Route 53 record"
   value       = aws_route53_record.website.fqdn
 }
+
+output "appsync_api_id" {
+  description = "ID of the AppSync GraphQL API"
+  value       = aws_appsync_graphql_api.main.id
+}
+
+output "appsync_api_url" {
+  description = "URL of the AppSync GraphQL API"
+  value       = aws_appsync_graphql_api.main.uris["GRAPHQL"]
+}
+
+output "appsync_api_arn" {
+  description = "ARN of the AppSync GraphQL API"
+  value       = aws_appsync_graphql_api.main.arn
+}
+
+output "appsync_authentication_type" {
+  description = "Authentication type configured for AppSync API"
+  value       = aws_appsync_graphql_api.main.authentication_type
+}

@@ -58,3 +58,25 @@ variable "cloudfront_price_class" {
     error_message = "Must be a valid CloudFront price class."
   }
 }
+
+variable "descope_project_id" {
+  description = "Descope Project ID for OIDC authentication"
+  type        = string
+  default     = "P38a668rJn8AUs65nESCiJqendj6"
+
+  validation {
+    condition     = length(var.descope_project_id) > 0
+    error_message = "Descope Project ID cannot be empty."
+  }
+}
+
+variable "descope_issuer_url" {
+  description = "Descope OIDC issuer URL"
+  type        = string
+  default     = "https://api.descope.com/P38a668rJn8AUs65nESCiJqendj6"
+
+  validation {
+    condition     = can(regex("^https://", var.descope_issuer_url))
+    error_message = "Descope issuer URL must start with https://."
+  }
+}
