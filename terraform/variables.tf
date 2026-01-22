@@ -73,7 +73,7 @@ variable "descope_project_id" {
 variable "descope_issuer_url" {
   description = "Descope OIDC issuer URL"
   type        = string
-  default     = "https://api.descope.com/P38a668rJn8AUs65nESCiJqendj6"
+  default     = "https://api.descope.com/v1/apps/P38a668rJn8AUs65nESCiJqendj6"
 
   validation {
     condition     = can(regex("^https://", var.descope_issuer_url))

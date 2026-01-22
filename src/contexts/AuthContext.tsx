@@ -1,6 +1,6 @@
 import { createContext, useContext, type ReactNode } from 'react';
 import { useDescope } from '@/hooks/useDescope';
-import type { AuthState, UserInfo } from '@/types/auth';
+import type { AuthState } from '@/types/auth';
 
 interface AuthContextValue extends AuthState {
   signInWithMagicLink: (email: string) => Promise<void>;
